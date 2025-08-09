@@ -1,0 +1,1 @@
+vless://699f29ba-6e9e-49e4-862d-37018745c49c@5.252.21.153:443?type=tcp&security=reality&pbk=VLcC4tx53xtQSJ9xWj_WpsDKiSvFWOFi7nRbt-X7vm0&fp=firefox&sni=mirror.yandex.ru&sid=261226b19e469f&spx=%2F&flow=xtls-rprx-vision#vless-1pyj3vhk
